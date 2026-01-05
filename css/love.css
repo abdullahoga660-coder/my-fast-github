@@ -1,0 +1,16 @@
+nav ul li a{
+    text-decoration: none;
+}
+nav ul li{
+    list-style: none;
+    display: inline;
+    margin-right: 40px;
+    text-align: justify;
+    color: red;
+}
+nav ul li:hover{
+    background-color: red;
+}
+.one{
+    background-color: brown;
+}
